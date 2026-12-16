@@ -46,10 +46,9 @@ const start=()=>{
    .from('.hl path',{strokeDasharray:260,strokeDashoffset:260,duration:1,ease:'power2.inOut'},1.1)
    .from('.lead,.cta>*,.ticks li',{y:26,opacity:0,duration:.8,stagger:.07},.8)
    .from('.fcard',{scale:.4,opacity:0,y:30,duration:.9,stagger:.15,ease:'back.out(1.8)'},1.2)
-   .from('.doodle',{scale:0,opacity:0,rotate:-90,duration:1,stagger:.2,ease:'back.out(2)'},1.3);
+;
  // idle float of hero cards
  $$('.fcard').forEach((c,i)=>gsap.to(c,{y:i%2?10:-10,duration:2.4+i*.4,repeat:-1,yoyo:true,ease:'sine.inOut',delay:2+i*.3}));
- gsap.to('.doodle.d1',{rotate:360,duration:24,repeat:-1,ease:'none'});
  gsap.to('.panel-emb',{rotate:90,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});}
  // inner page hero
  if(has('.phero')){const t2=gsap.timeline({defaults:{ease:'power4.out'}});

@@ -374,3 +374,4 @@ h1 .ln>span{display:inline-block}
 .kid.k1{height:112%;left:18%}
 .kid.k2{height:102%;left:47%}
 @media (max-width:900px){.kids{inset:0}.kid.k1{left:14%}.kid.k2{left:48%}}
+img.av{width:56px;height:56px;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 2px var(--orl)}
