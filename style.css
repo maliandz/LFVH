@@ -259,3 +259,25 @@ h1 .ln>span{display:inline-block}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
 .wd>span{display:inline-block}
+
+/* AEFE */
+.aefe{padding:110px 0 30px}
+.ag{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:center}
+.aefe-v{position:relative;aspect-ratio:1;max-width:460px;width:100%;margin:0 auto}
+.aefe-v::before{content:"";position:absolute;inset:8% 0 0 8%;border-radius:36px;background:var(--cl) url(assets/reseau_clair.svg) 0 0/70px}
+.aefe-logo{position:absolute;inset:0 8% 8% 0;background:#fff;border-radius:32px;box-shadow:var(--sh);display:grid;place-items:center;padding:16%}
+.aefe-logo img{width:100%;height:auto}
+.aefe-emb{position:absolute;width:90px;right:-14px;top:-24px}
+.aefe-chip{position:absolute;left:-20px;bottom:4%;display:flex;gap:12px;align-items:center;background:#fff;border-radius:18px;padding:12px 18px 12px 12px;box-shadow:var(--sh)}
+.aefe-chip .ic{width:44px;height:44px;border-radius:12px}.aefe-chip .ic svg{width:22px;height:22px}
+.aefe-chip b{display:block;color:var(--nv);font-size:16px}.aefe-chip small{font-size:13px}
+.todo{background:var(--sal);color:#7A5300;font-size:14px;font-weight:600;padding:2px 6px;border-radius:6px}
+.ap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:30px 0}
+.ap .ic{width:48px;height:48px;border-radius:14px;margin-bottom:12px}.ap .ic svg{width:23px;height:23px}
+.ap h3{font-size:17px;margin-bottom:6px}.ap p{font-size:14.5px;margin:0;line-height:1.5}
+.aefe-n{display:flex;flex-wrap:wrap;gap:12px 40px;padding:20px 0 6px;border-top:1px solid #DDE3EE}
+.aefe-n b{display:block;font-size:30px;font-weight:900;color:var(--bl);letter-spacing:-.02em}
+.aefe-n span{font-size:14px;font-weight:600}
+.note{font-size:12.5px;color:#7A8194;margin:6px 0 24px}
+@media (max-width:900px){.ag{grid-template-columns:1fr;gap:50px}.aefe-v{max-width:360px}.aefe-chip{left:-6px}}
+@media (max-width:620px){.ap{grid-template-columns:1fr;gap:18px}.aefe{padding-top:80px}.aefe-n{gap:12px 26px}.aefe-n b{font-size:24px}}
