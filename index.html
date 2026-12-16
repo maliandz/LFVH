@@ -4,157 +4,188 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lycée français Victor Hugo · Établissement du réseau AEFE</title>
-<meta name="claude:search" content="Site vitrine animé d’un lycée français en Mauritanie, version de démonstration avec contenus fictifs. On fait défiler une page d’accueil avec parallaxe, apparitions au défilement, actualités qui glissent à l’horizontale et compteurs. Style école moderne en bleu et orange avec grandes photos d’élèves.">
+<meta name="claude:search" content="Site vitrine animé d’un lycée français en Mauritanie, version de démonstration avec contenus fictifs. Page d’accueil claire en bleu et orange : grand titre, photo d’élèves sur un panneau bleu en diagonale, cartes flottantes, icônes des cycles, bandeau de chiffres, actualités en carrousel, témoignages d’exemple et formulaire de rendez-vous. Les blocs apparaissent au défilement avec de la parallaxe.">
 <meta name="description" content="Lycée français Victor Hugo, de la petite section à la terminale. Inscriptions ouvertes pour la rentrée 2027 – 2028.">
 <meta name="theme-color" content="#223B81">
 <link rel="icon" href="assets/embleme_bleu.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<p class="demo">Maquette · contenus, chiffres et coordonnées fictifs, à remplacer.</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-blocks" viewBox="0 0 24 24"><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><rect x="8" y="3" width="8" height="8" rx="1.5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9.5 3h5M10.5 3v6L5 19a1.5 1.5 0 001.3 2h11.4A1.5 1.5 0 0019 19l-5.5-10V3M7.5 15h9"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.8 5.7 3.8 9S14.6 18.3 12 21M12 3C9.4 5.7 8.2 8.7 8.2 12s1.2 6.3 3.8 9"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.6-1-2.8 0-1 .8-1.7 1.8-1.7H17a4 4 0 004-4C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.5c2.4.2 4 1.8 4.5 4.5"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 21l5-2.5 5 2.5-1.5-7"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+</svg>
 
-<div class="topbar"><div class="w">
-  <nav aria-label="Réseaux sociaux"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">YouTube</a></nav>
-  <nav aria-label="Accès rapides"><a href="#espaces">Espace familles</a><a href="#espaces">Pronote</a><a href="#contact">+222 00 00 00 00</a></nav>
-</div></div>
+<div class="progress" aria-hidden="true"></div>
+<p class="demo">Maquette · contenus, chiffres, témoignages et coordonnées fictifs, à remplacer.</p>
 
 <header class="hdr"><div class="w">
   <a class="logo" href="#top" aria-label="Accueil"><img src="assets/logo_horizontal_bleu.svg" alt="Lycée français Victor Hugo"></a>
   <nav class="nav" id="nav" aria-label="Navigation principale">
-    <a href="#top" class="on">Accueil</a><a href="#bienvenue">L’établissement</a><a href="#cycles">Scolarité</a><a href="#actus">Vie scolaire</a><a href="#espaces">Recrutement</a><a href="#contact">Contact</a>
-    <a href="#inscriptions" class="btn">Inscriptions</a>
+    <a href="#top" class="on">Accueil</a><a href="#projet">L’établissement</a><a href="#cycles">Scolarité</a><a href="#actus">Vie scolaire</a><a href="#contact">Contact</a>
   </nav>
+  <div class="hdr-cta"><a class="btn line sm" href="#espaces">Espace familles</a><a class="btn sm" href="#inscriptions">Inscriptions <svg><use href="#i-arrow"/></svg></a></div>
   <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span><span></span></button>
 </div></header>
 
 <main id="top">
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-bg" data-speed="0.35"><img src="assets/img/hero.jpg" alt="" fetchpriority="high"></div>
-  <div class="hero-veil"></div>
-  <img class="float f1" data-speed="-0.25" src="assets/embleme_orange.svg" alt="">
-  <img class="float f2" data-speed="-0.5" src="assets/embleme_blanc.svg" alt="">
-  <img class="float f3" data-speed="-0.15" src="assets/embleme_blanc.svg" alt="">
-  <div class="w hero-in">
-    <p class="kick split">Lycée français Victor Hugo · réseau AEFE</p>
-    <h1><span class="line"><span>Inscriptions</span></span><span class="line"><span>ouvertes</span></span><span class="line or"><span>Rentrée 2027 – 2028</span></span></h1>
-    <p class="lead">De la petite section à la terminale, un enseignement français ouvert sur le monde et ancré en Mauritanie.</p>
-    <div class="cta"><a class="btn" href="#inscriptions">Prendre rendez-vous</a><a class="btn ghost" href="#bienvenue">Découvrir le lycée</a></div>
+  <img class="doodle d1" src="assets/embleme_orange.svg" alt="" data-speed="-0.6">
+  <svg class="doodle d2" data-speed="-0.3" viewBox="0 0 60 60" aria-hidden="true"><path d="M8 40c10-18 22-26 44-30M40 6l12 4-6 11"/></svg>
+  <div class="w hero-g">
+    <div class="hero-t">
+      <p class="badge"><img src="assets/embleme_bleu.svg" alt=""> Réseau AEFE <i></i> Rentrée 2027 – 2028</p>
+      <h1><span class="ln"><span>Une école française,</span></span> <span class="ln"><span>des <em class="hl">portes<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14C50 5 140 3 197 9"/></svg></em> ouvertes</span></span> <span class="ln"><span>sur le monde.</span></span></h1>
+      <p class="lead">De la petite section à la terminale, le Lycée français Victor Hugo prépare chaque élève aux diplômes français, en lien étroit avec les familles et la culture du pays.</p>
+      <div class="cta"><a class="btn" href="#inscriptions">Prendre rendez-vous <svg><use href="#i-arrow"/></svg></a><a class="btn line" href="#projet">Découvrir le lycée</a></div>
+      <ul class="ticks"><li><svg><use href="#i-check"/></svg>Programmes français</li><li><svg><use href="#i-check"/></svg>Trois langues dès le primaire</li><li><svg><use href="#i-check"/></svg>Bac et brevet</li></ul>
+    </div>
+    <div class="hero-v">
+      <div class="panel"><div class="panel-pat" data-speed="0.2"></div><img class="panel-emb" src="assets/embleme_orange.svg" alt="" data-speed="-0.15"></div>
+      <figure class="ph-door"><img src="assets/img/hero.jpg" alt="Deux élèves souriants (photo d’illustration)" fetchpriority="high"></figure>
+      <div class="fcard fc1" data-speed="-0.35"><span class="ic or"><svg><use href="#i-users"/></svg></span><div><b>850</b><small>élèves accueillis</small></div></div>
+      <div class="fcard fc2" data-speed="-0.6"><span class="ic az"><svg><use href="#i-award"/></svg></span><div><b>100 %</b><small>de réussite au bac</small></div></div>
+      <div class="fcard fc3" data-speed="-0.2"><span class="ic sa"><svg><use href="#i-cal"/></svg></span><div><b>Portes ouvertes</b><small>Samedi 6 mars, 9 h</small></div></div>
+    </div>
   </div>
-  <div class="hero-chips"><span>Maternelle</span><span>Élémentaire</span><span>Collège</span><span>Lycée</span></div>
-  <a class="scrollhint" href="#bienvenue" aria-label="Défiler"><span></span></a>
 </section>
 
-<!-- BIENVENUE -->
-<section class="wel" id="bienvenue"><div class="w grid2">
-  <div>
-    <p class="kick reveal">Bienvenue</p>
-    <h2 class="reveal">Un lycée français <em>ouvert sur le monde</em></h2>
-    <p class="reveal">Le Lycée français Victor Hugo accueille les élèves de la petite section à la terminale et les prépare aux diplômes français : le diplôme national du brevet et le baccalauréat.</p>
-    <p class="reveal">Établissement du réseau de l’Agence pour l’enseignement français à l’étranger (AEFE), il place l’épanouissement, la rigueur et la curiosité de chaque élève au cœur de son projet, en lien étroit avec les familles et la culture du pays.</p>
-    <a class="btn blue reveal" href="#cycles">Notre projet</a>
+<!-- FEATURE ROW -->
+<section class="feat" id="cycles"><div class="w">
+  <div class="fg6" data-stagger>
+    <a href="#parcours" class="fi"><span class="ic sa"><svg><use href="#i-blocks"/></svg></span><h3>Maternelle</h3><p>Petite, moyenne et grande section</p></a>
+    <a href="#parcours" class="fi"><span class="ic oa"><svg><use href="#i-book"/></svg></span><h3>Élémentaire</h3><p>Du CP au CM2, lire, écrire, compter</p></a>
+    <a href="#parcours" class="fi"><span class="ic az"><svg><use href="#i-flask"/></svg></span><h3>Collège</h3><p>De la 6e à la 3e, brevet des collèges</p></a>
+    <a href="#parcours" class="fi"><span class="ic or"><svg><use href="#i-cap"/></svg></span><h3>Lycée</h3><p>De la seconde au baccalauréat</p></a>
+    <a href="#parcours" class="fi"><span class="ic bl"><svg><use href="#i-globe"/></svg></span><h3>Langues</h3><p>Français, arabe, anglais, espagnol</p></a>
+    <a href="#parcours" class="fi"><span class="ic pr"><svg><use href="#i-palette"/></svg></span><h3>Activités</h3><p>Sport, arts, sciences, clubs</p></a>
   </div>
-  <figure class="door clip">
-    <div class="par" data-speed="0.12"><img src="assets/img/porte.jpg" alt="Porte ornée d’une maison d’Oualata"></div>
-    <figcaption>Oualata, la ville aux portes qui a inspiré notre emblème.</figcaption>
-  </figure>
 </div></section>
 
-<!-- EMBLEME / STORY -->
-<section class="story">
-  <div class="story-bg" data-speed="0.3"><img src="assets/img/oualata.jpg" alt=""></div>
-  <div class="story-in w">
-    <img class="story-emb" src="assets/embleme_blanc.svg" alt="">
-    <p class="kick light">Notre emblème</p>
-    <h2 class="light">Quatre portes,<br><em>un seul nœud</em></h2>
-    <p>Dessiné à partir des portes ornées d’Oualata, l’emblème du lycée réunit quatre ouvertures en un seul tracé : celles qui mènent vers la langue, les savoirs, le monde et les autres.</p>
+<!-- PROJET -->
+<section class="proj" id="projet"><div class="w g2">
+  <div class="proj-v">
+    <div class="blob" data-speed="0.12"></div>
+    <figure class="ph-frame" data-r="clip"><img src="assets/img/parent.jpg" alt="Une mère et son enfant (photo d’illustration)"></figure>
+    <p class="hand" data-r="right">Apprendre,<br>grandir,<br>s’ouvrir<svg viewBox="0 0 120 14" aria-hidden="true"><path d="M2 9C30 3 80 2 118 7"/></svg></p>
+    <svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg>
   </div>
-</section>
-
-<!-- CHIFFRES -->
-<section class="nums"><div class="w">
-  <h2 class="light reveal">Le lycée en chiffres</h2>
-  <div class="ng">
-    <div class="reveal"><b data-count="850">0</b><span>élèves de la maternelle à la terminale</span></div>
-    <div class="reveal"><b data-count="30">0</b><span>nationalités représentées</span></div>
-    <div class="reveal"><b data-count="100" data-suffix=" %">0</b><span>de réussite au baccalauréat</span></div>
-    <div class="reveal"><b data-count="4">0</b><span>langues enseignées</span></div>
+  <div class="proj-t">
+    <p class="kick" data-r>Notre projet</p>
+    <h2 class="split">Un lycée français <em>ancré en Mauritanie</em></h2>
+    <p data-r>Établissement du réseau de l’Agence pour l’enseignement français à l’étranger (AEFE), le lycée place l’épanouissement, la rigueur et la curiosité de chaque élève au cœur de son projet.</p>
+    <ul class="checks" data-stagger>
+      <li><svg><use href="#i-check"/></svg>Enseignement conforme aux programmes français</li>
+      <li><svg><use href="#i-check"/></svg>Petits effectifs et suivi individualisé</li>
+      <li><svg><use href="#i-check"/></svg>Ouverture à la langue et à la culture du pays</li>
+    </ul>
+    <a class="btn" href="#pourquoi" data-r>En savoir plus <svg><use href="#i-arrow"/></svg></a>
   </div>
-  <small>Chiffres fictifs, à remplacer.</small>
 </div></section>
 
-<!-- ACTUS : horizontal pinned -->
-<section class="actus" id="actus">
-  <div class="actus-pin">
-    <div class="w actus-hd"><div><p class="kick sa">Restez informés</p><h2 class="light">Dernières actualités</h2></div><p class="hint">Faites défiler →</p></div>
-    <div class="track" id="track"></div>
+<!-- PARCOURS : photo cards -->
+<section class="par-s" id="parcours"><div class="w">
+  <div class="sh"><div><p class="kick" data-r>Pour chacun</p><h2 class="split">Trouvez <em>votre place</em> au lycée</h2></div><p class="sh-p" data-r>Familles, élèves et enseignants : un même établissement, des portes d’entrée différentes.</p></div>
+  <div class="pc3" data-stagger>
+    <article class="pc"><div class="im"><img src="assets/img/famille.jpg" alt="" loading="lazy"></div><h3>Familles</h3><p>Inscriptions, calendrier, restauration et transport : tout pour accompagner la scolarité de vos enfants.</p><a href="#inscriptions">Inscrire mon enfant <svg><use href="#i-arrow"/></svg></a></article>
+    <article class="pc"><div class="im"><img src="assets/img/eleve.jpg" alt="" loading="lazy"></div><h3>Élèves</h3><p>Orientation, examens, clubs et projets : les ressources pour réussir et s’épanouir au quotidien.</p><a href="#espaces">Espace élèves <svg><use href="#i-arrow"/></svg></a></article>
+    <article class="pc"><div class="im"><img src="assets/img/prof.jpg" alt="" loading="lazy"></div><h3>Enseignants</h3><p>Rejoignez une équipe engagée au sein du réseau AEFE, avec un accompagnement et une formation continue.</p><a href="#espaces">Nous rejoindre <svg><use href="#i-arrow"/></svg></a></article>
   </div>
-</section>
-
-<!-- MOT DU PROVISEUR -->
-<section class="mot">
-  <div class="mot-t">
-    <p class="kick sa reveal">Mot du proviseur</p>
-    <h2 class="light reveal">Chers élèves, chers parents</h2>
-    <blockquote class="reveal">« Chaque élève qui pousse nos portes doit y trouver la sienne vers le monde. »</blockquote>
-    <p class="reveal">Cette année encore, nos élèves se sont distingués aux examens et dans de nombreux projets. Ces réussites témoignent du travail et de l’engagement de toute la communauté éducative. Je vous souhaite à toutes et à tous une excellente année scolaire.</p>
-    <p class="reveal"><b>[Prénom Nom]</b>, proviseur</p>
-  </div>
-  <figure class="mot-ph"><div class="par zoom" data-speed="0.15"><img src="assets/img/proviseur.jpg" alt="Portrait du proviseur (photo d’illustration)"></div></figure>
-</section>
-
-<!-- CYCLES -->
-<section class="cyc" id="cycles"><div class="w">
-  <p class="kick reveal">Scolarité</p>
-  <h2 class="reveal">De la maternelle <em>au baccalauréat</em></h2>
-  <div class="cg" id="cg"></div>
 </div></section>
 
-<!-- ACTIVITES marquee -->
-<section class="act" aria-label="Activités périscolaires">
-  <div class="mq"><ul id="mq1"></ul></div>
-  <div class="mq rev"><ul id="mq2"></ul></div>
+<!-- STATS -->
+<section class="stats-s"><div class="w">
+  <div class="stats" data-r="scale">
+    <img class="st-emb" src="assets/embleme_blanc.svg" alt="" data-speed="-0.2">
+    <p class="kick sa">Le lycée en chiffres</p>
+    <div class="sg">
+      <div><b data-count="850">0</b><span>élèves</span></div>
+      <div><b data-count="30" data-suffix="+">0</b><span>nationalités</span></div>
+      <div><b data-count="100" data-suffix=" %">0</b><span>de réussite au bac</span></div>
+      <div><b data-count="4">0</b><span>langues enseignées</span></div>
+      <div><b data-count="15">0</b><span>élèves par classe en moyenne</span></div>
+    </div>
+    <small>Chiffres fictifs, à remplacer.</small>
+  </div>
+</div></section>
+
+<!-- POURQUOI -->
+<section class="why" id="pourquoi"><div class="w g-why">
+  <div class="why-t"><p class="kick" data-r>Pourquoi nous choisir</p><h2 class="split">Une école <em>exigeante et bienveillante</em></h2><p data-r>Un cadre sûr, des équipes qualifiées et un lien constant avec les familles.</p><a class="btn line" href="#inscriptions" data-r>Visiter le lycée</a></div>
+  <div class="wg" data-stagger>
+    <div class="wi"><span class="ic sa"><svg><use href="#i-shield"/></svg></span><h3>Un cadre sûr</h3><p>Campus sécurisé, encadrement attentif à chaque âge.</p></div>
+    <div class="wi"><span class="ic sa"><svg><use href="#i-award"/></svg></span><h3>Diplômes français</h3><p>Brevet et baccalauréat reconnus dans le monde entier.</p></div>
+    <div class="wi"><span class="ic sa"><svg><use href="#i-users"/></svg></span><h3>Équipes qualifiées</h3><p>Enseignants formés au sein du réseau AEFE.</p></div>
+    <div class="wi"><span class="ic sa"><svg><use href="#i-globe"/></svg></span><h3>Ouverture</h3><p>Échanges, voyages et projets avec d’autres lycées.</p></div>
+    <div class="wi"><span class="ic sa"><svg><use href="#i-chat"/></svg></span><h3>Lien avec les familles</h3><p>Rencontres régulières et espace numérique.</p></div>
+    <div class="wi"><span class="ic sa"><svg><use href="#i-palette"/></svg></span><h3>Vie scolaire riche</h3><p>Sport, arts, sciences et engagement citoyen.</p></div>
+  </div>
+</div></section>
+
+<!-- ACTUS carousel -->
+<section class="actus" id="actus"><div class="w">
+  <div class="sh"><div><p class="kick" data-r>Vie scolaire</p><h2 class="split">Dernières <em>actualités</em></h2></div>
+    <div class="arrows"><button class="ar prev" aria-label="Précédent"><svg><use href="#i-arrow"/></svg></button><button class="ar next" aria-label="Suivant"><svg><use href="#i-arrow"/></svg></button></div></div>
+</div>
+  <div class="track" id="track" data-stagger></div>
 </section>
+
+<!-- TEMOIGNAGES -->
+<section class="tst"><div class="w g-tst">
+  <div class="tst-t"><p class="kick" data-r>Ils en parlent</p><h2 class="split">La parole <em>aux familles</em></h2><p data-r>Témoignages d’exemple, à remplacer par de vrais témoignages recueillis avec l’accord des personnes.</p></div>
+  <div class="tg" data-stagger>
+    <blockquote class="tc"><p>« Nos enfants ont trouvé un cadre exigeant et chaleureux. L’équipe nous tient informés à chaque étape. »</p><footer><span class="av">A</span><div><b>[Prénom Nom]</b><small>Parent d’élèves, élémentaire</small></div></footer></blockquote>
+    <blockquote class="tc"><p>« Les projets en langues et les sorties m’ont donné envie de partir étudier à l’étranger. »</p><footer><span class="av or">B</span><div><b>[Prénom Nom]</b><small>Ancienne élève, promotion 2026</small></div></footer></blockquote>
+    <blockquote class="tc"><p>« Travailler ici, c’est faire partie d’un réseau qui accompagne et forme ses enseignants. »</p><footer><span class="av az">C</span><div><b>[Prénom Nom]</b><small>Enseignant, collège</small></div></footer></blockquote>
+  </div>
+</div></section>
 
 <!-- ESPACES -->
-<section class="duo" id="espaces">
-  <div class="d1 reveal"><img src="assets/embleme_blanc.svg" alt=""><h3>Vous êtes parent ou élève ?</h3><p>Emplois du temps, notes et informations : connectez-vous avec les identifiants fournis par l’établissement.</p><a class="btn white" href="#">Se connecter</a></div>
-  <div class="d2 reveal"><img src="assets/embleme_blanc.svg" alt=""><h3>Vous êtes enseignant ?</h3><p>Rejoignez une équipe engagée au sein du réseau AEFE : enseignants, encadrants et personnels administratifs.</p><a class="btn" href="#">Postuler</a></div>
-</section>
+<section class="duo" id="espaces"><div class="w dg" data-stagger>
+  <div class="dc d-bl"><img src="assets/embleme_blanc.svg" alt=""><h3>Vous êtes parent ou élève ?</h3><p>Emplois du temps, notes et informations : connectez-vous avec les identifiants fournis par l’établissement.</p><a class="btn white" href="#">Se connecter</a></div>
+  <div class="dc d-or"><img src="assets/embleme_blanc.svg" alt=""><h3>Vous êtes enseignant ?</h3><p>Enseignants, encadrants, personnels administratifs : consultez nos offres de poste.</p><a class="btn navy" href="#">Postuler</a></div>
+</div></section>
 
-<!-- INSCRIPTIONS -->
-<section class="ins" id="inscriptions">
-  <div class="ins-bg" data-speed="0.25"><img src="assets/img/famille.jpg" alt=""></div>
-  <img class="ins-emb" src="assets/embleme_orange.svg" alt="">
-  <div class="w ins-in">
-    <p class="kick sa">Rentrée 2027 – 2028</p>
-    <h2 class="light">Le bureau des inscriptions <em>vous accueille</em></h2>
-    <p>Du lundi au jeudi de 8 h à 16 h, le vendredi de 8 h à 12 h. Dossiers à déposer avant le 15 mars.</p>
+<!-- CTA + FORM -->
+<section class="ins" id="inscriptions"><div class="w">
+  <div class="banner" data-r="scale">
+    <img class="bn-emb" src="assets/embleme_blanc.svg" alt="">
+    <div><p class="kick">Rentrée 2027 – 2028</p><h2>Les inscriptions sont ouvertes</h2><p>Du lundi au jeudi de 8 h à 16 h, le vendredi de 8 h à 12 h. Dossiers à déposer avant le 15 mars.</p></div>
     <form class="rdv" id="rdv">
       <label>Nom du parent<input name="n" required autocomplete="name"></label>
       <label>Téléphone<input name="t" type="tel" required autocomplete="tel"></label>
       <label>Niveau souhaité<select name="c"><option>Maternelle</option><option>Élémentaire</option><option>Collège</option><option>Lycée</option></select></label>
-      <button class="btn" type="submit">Demander un rendez-vous</button>
+      <button class="btn navy" type="submit">Demander un rendez-vous <svg><use href="#i-arrow"/></svg></button>
       <p class="msg" role="status" aria-live="polite"></p>
     </form>
   </div>
-</section>
+</div></section>
 </main>
 
 <footer class="ftr" id="contact"><div class="w">
-  <div class="fg">
+  <div class="fgr">
     <div><img class="flogo" src="assets/logo_horizontal_blanc.svg" alt="Lycée français Victor Hugo"><p>Établissement du réseau AEFE<br>[statut à confirmer]</p></div>
     <div><h4>Contact</h4><ul><li>BP 0000 · [Ville], Mauritanie</li><li>+222 00 00 00 00</li><li>contact@lfvh.example</li></ul></div>
-    <div><h4>L’établissement</h4><ul><li><a href="#bienvenue">Projet d’établissement</a></li><li><a href="#">Équipes</a></li><li><a href="#">Calendrier scolaire</a></li><li><a href="#espaces">Recrutement</a></li></ul></div>
+    <div><h4>L’établissement</h4><ul><li><a href="#projet">Projet d’établissement</a></li><li><a href="#">Équipes</a></li><li><a href="#">Calendrier scolaire</a></li><li><a href="#espaces">Recrutement</a></li></ul></div>
     <div><h4>Scolarité</h4><ul><li><a href="#cycles">Maternelle</a></li><li><a href="#cycles">Élémentaire</a></li><li><a href="#cycles">Collège</a></li><li><a href="#cycles">Lycée</a></li></ul></div>
   </div>
-  <div class="legal"><span>© 2027 Lycée français Victor Hugo</span><span>Mentions légales · Confidentialité</span></div>
+  <div class="legal"><span>© 2027 Lycée français Victor Hugo</span><span><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">YouTube</a></span><span>Mentions légales · Confidentialité</span></div>
 </div></footer>
-
-<a class="sticky" href="#inscriptions">Bureau des inscriptions · +222 00 00 00 00</a>
 
 <script src="assets/js/gsap.min.js" defer></script>
 <script src="assets/js/ScrollTrigger.min.js" defer></script>
