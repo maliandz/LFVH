@@ -375,3 +375,43 @@ h1 .ln>span{display:inline-block}
 .kid.k2{height:102%;left:47%}
 @media (max-width:900px){.kids{inset:0}.kid.k1{left:14%}.kid.k2{left:48%}}
 img.av{width:56px;height:56px;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 2px var(--orl)}
+
+/* ---------- revue responsive (17 déc.) ---------- */
+a.card{text-decoration:none;color:inherit}
+.crumb{flex-wrap:nowrap;overflow:hidden}
+.crumb>*{flex:none}
+.crumb b{flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+@media (max-width:900px){
+  .pc3{grid-template-columns:repeat(3,1fr);gap:20px}
+  .pc h3{font-size:19px}.pc p{font-size:14.5px}
+  .tg{grid-template-columns:1fr;max-width:620px}
+  .proj-v,.sp-v{max-width:520px;width:100%;margin-inline:auto}
+  .phero{padding-bottom:50px}
+  .phero.noimg{padding-bottom:30px}
+  .why{padding:80px 0 60px}.tst{padding:80px 0}.par-s{padding:80px 0}.proj{padding:70px 0}
+  .aefe-emb{right:0}
+}
+@media (max-width:620px){
+  .pc3{grid-template-columns:1fr;gap:36px}
+  .feat{padding:50px 0 20px}
+  .ps{padding:56px 0}
+  .why,.tst,.par-s,.proj{padding:60px 0}
+  .aefe{padding-top:60px}
+  .ins{padding:30px 0 60px}
+  .phero{padding-top:20px}
+  .ph-v{height:320px}
+  .hero-v{height:440px}
+  .h1s{font-size:clamp(30px,8.5vw,40px)}
+  h1{font-size:clamp(34px,10vw,44px)}
+  .lead{font-size:17px}
+  .rdv .btn{white-space:normal;text-align:center}
+  .aefe-v{max-width:300px}
+  .aefe-chip{left:0}
+  .stats .sg b{font-size:34px}
+  .legal{flex-direction:column}
+}
+@media (max-width:900px){
+  .nav a::after{display:none}
+  .nav a.on{color:var(--or)}
+  .nav a.nav-m:last-child{margin-top:16px;border:0;background:var(--or);color:#fff;border-radius:999px;text-align:center;padding:14px}
+}
